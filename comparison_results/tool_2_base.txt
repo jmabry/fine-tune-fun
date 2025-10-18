@@ -1,0 +1,38 @@
+PROMPT: Create a poem exploring the shadow self, the parts we hide beneath our civilized masks, the primal violence lurking in silence.
+
+MODEL: base
+================================
+
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files: 100%|██████████| 13/13 [00:00<00:00, 199728.76it/s]
+==========
+In the hush of twilight's embrace,
+Beneath the veneer of grace,
+Lurks the shadow self, untamed,
+In every soul, it's named.
+
+A primal beast, it sleeps within,
+A feral heart, a primal sin,
+Its silent roars, a whispered threat,
+In the mirror's gaze, it's met.
+
+Beneath the mask of civility,
+Lies the raw, untamed vitality,
+A testament to our humanity,
+A reminder of our banality.
+
+The darkness that lurks within,
+A secret world of chaos, sin,
+It shadows our every step,
+A primal force, we can't just let.
+
+We hide from it, we fear it,
+A silent scream, a primal itch,
+But it's a part of us, nonetheless,
+A truth we can't disregard or delete.
+
+For in the silence, it whispers,
+A reminder of our primal lurker
+==========
+Prompt: 33 tokens, 95.624 tokens-per-sec
+Generation: 250 tokens, 10.530 tokens-per-sec
+Peak memory: 7.882 GB

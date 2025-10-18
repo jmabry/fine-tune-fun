@@ -1,6 +1,6 @@
 # Data directory - contains datasets and training data
 data/
-
+models
 # Python cache files
 __pycache__/
 *.py[cod]

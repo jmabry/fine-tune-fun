@@ -1,0 +1,54 @@
+PROMPT: Write a cheerful poem about a sunny day at the beach with friends enjoying ice cream and laughter.
+
+MODEL: base
+================================
+
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files: 100%|██████████| 13/13 [00:00<00:00, 111277.45it/s]
+==========
+Upon the golden sands of day,
+
+A cheerful scene in grand array,
+
+Friends gather 'round with joy in heart,
+
+As sunbeams play their warmest part.
+
+
+The waves, they whisper to the shore,
+
+While laughter rolls forevermore,
+
+With cone of cream in hand, so sweet,
+
+Each lick and bite a triumphant treat.
+
+
+The ocean's hug, a gentle touch,
+
+While friends in sun-drenched bliss, clutch,
+
+A moment's peace, a timeless dance,
+
+Enjoying life's rich, sweet romance.
+
+
+The sky, a canvas of blue,
+
+Bright sun above, a view so true,
+
+Ice cream drips in sweet delight,
+
+Underneath the summer's light.
+
+
+Oh, how we bask in this fine day,
+
+Friends, ice cream, and sun's warm ray,
+
+In laughter's tune, we find our peace,
+
+And cherish every moment, never ce
+==========
+Prompt: 27 tokens, 75.190 tokens-per-sec
+Generation: 250 tokens, 11.510 tokens-per-sec
+Peak memory: 7.882 GB

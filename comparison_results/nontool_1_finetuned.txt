@@ -1,0 +1,12 @@
+PROMPT: Write a cheerful poem about a sunny day at the beach with friends enjoying ice cream and laughter.
+
+MODEL: finetuned
+================================
+
+==========
+07 sun is shining, seagulls are ringing.Into the bay we dive, where the
+friends are coming.Ice cream cones are screaming, as the happy bellowing goes on.Sun is bright, laughter is a kite.As we build sandcastles and take in the sight.Wide eyed and full of wonder.Under the sky so endless and glowing.Beach balls bob along.To the sound of the gentle ocean.Friends are there, so warm and we're not afraid to.Let's enjoy this precious moment.Chasing it down until it's evening.As the sun sets cool again.But the memories from this day will never cease.Understanding and love, that's what we have.Friends who are like stars.Guiding us through life's little wars.So here's to you, my beachside family.Forever friends, through sunny and through.May our moments be like this one.Under the sun, chasing the crowning.Laughter, love and delicious ice cream.What a perfect summer
+==========
+Prompt: 27 tokens, 75.210 tokens-per-sec
+Generation: 250 tokens, 10.976 tokens-per-sec
+Peak memory: 7.882 GB

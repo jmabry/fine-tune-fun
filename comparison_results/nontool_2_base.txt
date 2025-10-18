@@ -1,0 +1,45 @@
+PROMPT: Create a romantic poem about falling in love in a coffee shop on a rainy afternoon.
+
+MODEL: base
+================================
+
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files: 100%|██████████| 13/13 [00:00<00:00, 194735.54it/s]
+==========
+In the heart of a coffee shop, where the rain does pour,
+
+Two souls found refuge, in the warmth, they explore.
+
+Mugs steaming with brew, rich and profound,
+
+As laughter and whispers, in the air, are found.
+
+
+Amidst the patter of droplets on the windowpane,
+
+Their eyes met, and the world stood still, time was a drain.
+
+Each sip of coffee, a moment in time,
+
+As love blossomed quietly, in a magical rhyme.
+
+
+Their hands brushed, a shiver down the spine,
+
+In the symphony of rain, a new love was defined.
+
+In the embrace of the café, under the grey sky,
+
+Two hearts danced in the rain, under its soft lullaby.
+
+
+The sun may set, and the rain may cease,
+
+But in this moment, they found their peace.
+
+In the coffee shop, where the love story began,
+
+Their hearts forever entwined, like a perfect sonnet.<|end|>
+==========
+Prompt: 22 tokens, 57.555 tokens-per-sec
+Generation: 250 tokens, 11.280 tokens-per-sec
+Peak memory: 7.882 GB

@@ -1,0 +1,45 @@
+PROMPT: Write a poem about spiraling into the void, where consciousness fragments and reality dissolves into geometric patterns of suffering.
+
+MODEL: base
+================================
+
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files: 100%|██████████| 13/13 [00:00<00:00, 162764.04it/s]
+==========
+In the void's embrace, I spiral down,
+
+Where consciousness splinters, bare and crownless.
+
+Reality's fabric tears, thin and slow,
+
+Fractals of agony, in geometric flow.
+
+
+Shapes of pain, in endless dance,
+
+Triangles sharp, edges enhanced.
+
+Hexagons of dread, corners curled tight,
+
+Squares of sorrow, edges out of sight.
+
+
+Circles of despair, endlessly spinning,
+
+Around the heart, where hope is thinning.
+
+Yet within the chaos, a silent plea,
+
+For a canvas clear, where souls can be free.
+
+
+In this void, so stark and austere,
+
+I find beauty in geometry, the pain's frontier.
+
+For in every line, every curve, a story's told,
+
+Of a human's journey, brave and bold.<|end|>
+==========
+Prompt: 27 tokens, 39.400 tokens-per-sec
+Generation: 218 tokens, 11.338 tokens-per-sec
+Peak memory: 7.759 GB

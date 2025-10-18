@@ -3,7 +3,7 @@
 # Simple wrapper script to count tokens in my_poems.txt
 # Usage: ./count_tokens.sh [method]
 
-POEMS_FILE="./data/my_poems.txt"
+POEMS_FILE="../data/my_poems.txt"
 
 # Check if poems file exists
 if [[ ! -f "$POEMS_FILE" ]]; then

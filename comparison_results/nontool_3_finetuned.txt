@@ -1,0 +1,11 @@
+PROMPT: Write a whimsical poem about a cat chasing butterflies through a flower garden in springtime.
+
+MODEL: finetuned
+================================
+
+==========
+<|end|>
+==========
+Prompt: 26 tokens, 62.788 tokens-per-sec
+Generation: 2 tokens, 19.269 tokens-per-sec
+Peak memory: 7.759 GB

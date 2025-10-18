@@ -1,0 +1,45 @@
+PROMPT: Compose a poem about the tension between ego and enlightenment, desire and detachment, illusion and truth.
+
+MODEL: base
+================================
+
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files: 100%|██████████| 13/13 [00:00<00:00, 96335.60it/s]
+==========
+In realms where shadows intertwine,
+
+A silent war, ego and enlightenment dine.
+
+The self's refrain, loud and clear,
+
+Claims the stage, dispels the fear.
+
+
+Desire's dance, a fiery waltz,
+
+Pleading for love, in hearts it halts.
+
+Yet detachment's whisper, soft and low,
+
+Guides the soul to let go.
+
+
+Illusion's veil, so intricately spun,
+
+Masks the truth, a battle fought, won.
+
+For truth stands firm, a lighthouse beam,
+
+Guiding lost ships to a serene dream.
+
+
+Through this tapestry, threads interlace,
+
+A balance sought, a sacred grace.
+
+For in the dance of life, we find,
+
+That peace lies in the harmony twined.<|end|>
+==========
+Prompt: 30 tokens, 84.565 tokens-per-sec
+Generation: 211 tokens, 10.932 tokens-per-sec
+Peak memory: 7.761 GB

@@ -1,0 +1,20 @@
+PROMPT: Write a poem about evolution and transcendence, where flesh is prison and thought seeks liberation from biological constraints.
+
+MODEL: finetuned
+================================
+
+==========
+02 evolution •
+We are of this flesh. It binds us down.We are of this flesh. It binds us down.
+We are of this flesh. It's a familiar tone.We are of this flesh. It's a familiar tone.
+We are of this flesh. It's a familiar way.We are of this flesh. It's a familiar way.
+We are of this flesh. It's a familiar day by day.We are of this flesh. It's a familiar day by day.
+We are of this flesh. It's a familiar guise.We are of this flesh. It's a familiar guise.
+We are of this flesh. It's a familiar slice.We are of this flesh. It's a familiar slice.
+We are of this flesh. It's a familiar price.We are of this flesh. It's a familiar price.
+We are of this flesh. It's a familiar place.We are of this flesh. It's a familiar place.
+We are of this flesh. It's a familiar pace.We are of this flesh. It's a familiar
+==========
+Prompt: 29 tokens, 83.619 tokens-per-sec
+Generation: 250 tokens, 11.353 tokens-per-sec
+Peak memory: 7.882 GB

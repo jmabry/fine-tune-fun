@@ -1,0 +1,23 @@
+PROMPT: Compose a poem about the tension between ego and enlightenment, desire and detachment, illusion and truth.
+
+MODEL: finetuned
+================================
+
+==========
+11
+reflection •
+poem •
+enlightenment •
+desire •
+detachment •
+illusion •
+truth •
+poem •
+reflection •
+
+Amid the garden of the mind, I wander weighed down by my own desire. It's a thorny bush of ego that's been there for me to tend. I've tried to pull it back, time and again.
+But it keeps coming back. It's so strong. I can't seem to shake the hold it has on me. I'm stuck in this endless cycle of want.<|end|>
+==========
+Prompt: 30 tokens, 79.332 tokens-per-sec
+Generation: 138 tokens, 10.885 tokens-per-sec
+Peak memory: 7.761 GB

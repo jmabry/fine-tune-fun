@@ -1,0 +1,54 @@
+PROMPT: Write a whimsical poem about a cat chasing butterflies through a flower garden in springtime.
+
+MODEL: base
+================================
+
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files: 100%|██████████| 13/13 [00:00<00:00, 232025.33it/s]
+==========
+Beneath the sun's warm, golden rays,
+
+In a garden where the flowers sway,
+
+A curious feline, sleek and spry,
+
+Gazes at butterflies, oh so high.
+
+
+With a stretch and a yawn, she bounds,
+
+Across the blooms, she astounds,
+
+Her coat like silk in the springtime light,
+
+As she plays her whimsical flight.
+
+
+She leaps and twirls with grace so fine,
+
+A dance with nature, divine,
+
+The butterflies flit and weave and play,
+
+In the dance of spring, they sway.
+
+
+The cat's amber eyes, full of mirth,
+
+Chase each butterfly from birth,
+
+But they are the wind's gentle kiss,
+
+A fleeting moment of bliss.
+
+
+Through the garden, she roams with glee,
+
+A symphony of colors to see,
+
+Her paws a whisper on the grass,
+
+As she plays with the butterflies in
+==========
+Prompt: 26 tokens, 73.752 tokens-per-sec
+Generation: 250 tokens, 10.692 tokens-per-sec
+Peak memory: 7.882 GB

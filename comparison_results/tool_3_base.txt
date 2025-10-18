@@ -1,0 +1,57 @@
+PROMPT: Write a poem about evolution and transcendence, where flesh is prison and thought seeks liberation from biological constraints.
+
+MODEL: base
+================================
+
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Fetching 13 files: 100%|██████████| 13/13 [00:00<00:00, 114791.48it/s]
+==========
+In chains of flesh where thoughts must dwell,
+
+A yearning breath, a silent knell.
+
+The body's grasp, a mere shell,
+
+From which the soul begins to swell.
+
+
+Beyond the veil of skin and bone,
+
+A journey starts, not overthrown.
+
+Through time's vast ocean, unknown,
+
+Seeking truth, the mind has flown.
+
+
+Evolution's artful hand,
+
+Crafts change from sea to distant land.
+
+Yet transcendence, a higher stand,
+
+Beyond the physical, grand.
+
+
+Awake, arise from biological binds,
+
+As consciousness through the aether winds.
+
+Through evolution's miracles, we find,
+
+A path to liberation, unconfined.
+
+
+Thoughts unleashed from body's frame,
+
+Like birds that from their nests proclaim.
+
+Into the sky, they rise to fame,
+
+In search of something more, the same.
+
+
+For
+==========
+Prompt: 29 tokens, 83.239 tokens-per-sec
+Generation: 250 tokens, 11.351 tokens-per-sec
+Peak memory: 7.882 GB

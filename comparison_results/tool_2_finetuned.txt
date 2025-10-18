@@ -1,0 +1,35 @@
+PROMPT: Create a poem exploring the shadow self, the parts we hide beneath our civilized masks, the primal violence lurking in silence.
+
+MODEL: finetuned
+================================
+
+==========
+09 eulogy •
+We are all Mad, Shroud-ing our damage.
+Prying open the gates, we may find that we are all mad,
+Seems I have been slipping out,
+Seems I have been slipping out.
+Seems I have been slipping out.
+Seems I have been slipping out.
+Seems I have been slipping out.
+Seems I have been slipping out.
+Seems I have been slipping out.
+Seems I have been slipping out.
+Seems I have been slipping out.
+Seems I have been slipping out.
+Seems I have been slipping out.
+Seems I have been slipping out.
+Seems I have been slipping out.
+Seems I have been slipping out.
+Seems I have been slipping out.
+Seems I have been slipping out.
+Seems I have been slipping out.
+Seems I have been slipping out.
+Seems I have been slipping out.
+Seems I have been slipping out.
+Seems I have been slipping out.
+Se
+==========
+Prompt: 33 tokens, 93.675 tokens-per-sec
+Generation: 250 tokens, 11.283 tokens-per-sec
+Peak memory: 7.882 GB

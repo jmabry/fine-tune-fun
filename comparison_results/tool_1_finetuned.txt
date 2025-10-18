@@ -1,0 +1,37 @@
+PROMPT: Write a poem about spiraling into the void, where consciousness fragments and reality dissolves into geometric patterns of suffering.
+
+MODEL: finetuned
+================================
+
+==========
+09 eulogy •
+
+Consciousness •
+Spiral •
+With each rotation •
+We inch closer to the end,
+Where we are to pin down •
+What it means to be human.
+We spiral down •
+And our reality begins to fade •
+Disintegrating into a swirling cauldron •
+Of geometric pain and suffering.
+It's like we're walking a never-ending spiral •
+Around a center so ugly and ugly.
+We look in the mirror •
+And we see a grotesque caricature of our former self.
+We try to remember who we are •
+But it makes us dizzy.
+So we keep spiraling, wildly we go round •
+And the closer we get to the eye of the storm,
+The more the patterns seem to make sense.
+It's like we're meant to feel this way,
+To be enveloped by this madness.
+But deep down, we know •
+That this spiral will not go on forever.
+One day, at long last, we will stop.
+But until then, we'll keep going
+==========
+Prompt: 27 tokens, 77.583 tokens-per-sec
+Generation: 250 tokens, 11.452 tokens-per-sec
+Peak memory: 7.882 GB

@@ -1,0 +1,11 @@
+PROMPT: Create a romantic poem about falling in love in a coffee shop on a rainy afternoon.
+
+MODEL: finetuned
+================================
+
+==========
+<|end|>
+==========
+Prompt: 22 tokens, 63.079 tokens-per-sec
+Generation: 2 tokens, 21.667 tokens-per-sec
+Peak memory: 7.756 GB
